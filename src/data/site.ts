@@ -7,7 +7,7 @@ export const site = {
   title: "AHAMMAD ALI — YouTube AI Automation & Agent Builder, Bangladesh",
   shortTitle: "AHAMMAD ALI — aLi",
   description:
-    "AHAMMAD ALI (Ali Bhai) is a YouTube AI automation developer and AI agent builder from Bangladesh. He builds AI agents that research, script, voice and publish YouTube videos, for his own channels and for clients.",
+    "AHAMMAD ALI (Ali Bhai) is a YouTube AI automation developer and AI agent builder from Bangladesh, building AI agents that make and publish videos.",
   nicknames: ["aLi", "Ali", "Ali Bhai", "aLi Bhai", "Ahammad", "Ahmmad", "Ahmmad Ali", "AHAMMAD ALI Bhai"],
   roles: [
     "YouTube AI Automation Developer",
