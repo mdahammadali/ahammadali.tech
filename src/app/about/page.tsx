@@ -30,6 +30,7 @@ const music = [
 const profiles = [
   { name: "GitHub", href: site.github },
   { name: "Facebook", href: site.facebook },
+  { name: "LinkedIn", href: site.linkedin },
 ];
 
 const h2 = "t-display mt-14 text-[clamp(1.6rem,4vw,2.2rem)] text-text";

@@ -23,6 +23,7 @@ export const site = {
   github: "https://github.com/mdahammadali",
   email: "c.ahammadali@gmail.com",
   facebook: "https://www.facebook.com/c.ahammadalii",
+  linkedin: "https://www.linkedin.com/in/mdahammadali",
   facebookHandle: "c.ahammadalii",
   githubHandle: "mdahammadali",
   appleMusic: "https://music.apple.com/us/artist/ahammad-ali/1587732656",
