@@ -43,6 +43,7 @@ export default function AboutPage() {
     url: `${site.url}/about/`,
     name: title,
     mainEntity: { "@id": `${site.url}/#person` },
+    about: { "@type": "Organization", "@id": "https://sajaproduction.live/#org", name: "Saja Production", url: "https://sajaproduction.live/" },
   };
 
   return (
@@ -60,6 +61,12 @@ export default function AboutPage() {
 
         <h2 className={h2}>Also known as</h2>
         <p className={p}>{[site.name, ...site.nicknames].join(" · ")}</p>
+
+        <h2 className={h2}>My studio: Saja Production</h2>
+        <p className={p}>
+          I run <a href="https://sajaproduction.live/" className={a}>Saja Production</a>, my studio for AI agents,
+          YouTube automation, AI tools, plugins and skills, and YouTube copyright help for creators.
+        </p>
 
         <h2 className={h2}>YouTube channels</h2>
         <ul className="mt-4 space-y-3">
