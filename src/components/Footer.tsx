@@ -45,6 +45,11 @@ export function Footer() {
                 </Link>
               </li>
             ))}
+            <li>
+              <Link href="/about/" className="text-[0.92rem] text-text-2 hover:text-text">
+                About AHAMMAD ALI
+              </Link>
+            </li>
           </ul>
         </nav>
         <nav aria-label="Projects">

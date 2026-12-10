@@ -95,7 +95,7 @@ const personLd = {
       description: site.description,
       address: { "@type": "PostalAddress", addressCountry: "BD" },
       nationality: { "@type": "Country", name: "Bangladesh" },
-      sameAs: [site.github, site.facebook],
+      sameAs: [site.github, site.facebook, site.appleMusic, site.spotify, site.deezer, site.youtubeGoooAI, site.youtubeHugaNews, site.youtubeSaja, site.youtubeVoiceOfRangpur],
       email: `mailto:${site.email}`,
       makesOffer: {
         "@type": "OfferCatalog",
